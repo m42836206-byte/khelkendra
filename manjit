@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports News Hub</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #ff4500;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .news {
+            background: white;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .news h2 {
+            color: #333;
+        }
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sports News Hub</h1>
+    <p>Latest Cricket & Football Updates</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Cricket</a>
+    <a href="#">Football</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="news">
+        <h2>India wins thrilling cricket match</h2>
+        <p>India defeated Australia in a last-over thriller. Fans were excited after an amazing finish.</p>
+    </div>
+
+    <div class="news">
+        <h2>Football League Updates</h2>
+        <p>Top teams are battling for the title. This season is getting more exciting every week.</p>
+    </div>
+
+    <div class="news">
+        <h2>Player of the Week</h2>
+        <p>A young player shines with outstanding performance in both batting and fielding.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Sports News Hub | Made by You 💪</p>
+</footer>
+
+</body>
+</html>
